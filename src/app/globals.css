@@ -1,0 +1,176 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Màu cố định theo mảng sống: nền icon (tint), nét icon (deep). Giống nhau ở cả hai chế độ. */
+@theme {
+  --color-ink: #2b2a33;
+  --color-mint-tint: #d4f2e3;
+  --color-mint-deep: #1f6e52;
+  --color-sky-tint: #dce8fc;
+  --color-sky-deep: #234f99;
+  --color-butter-tint: #fbebc2;
+  --color-butter-deep: #7a5a0c;
+  --color-lavender-tint: #e9e0fa;
+  --color-lavender-deep: #523a9e;
+  --color-peach-tint: #ffddd3;
+  --color-peach-deep: #9c3f2a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-be-vietnam), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-heading: var(--font-be-vietnam), ui-sans-serif, system-ui, sans-serif;
+  /* Màu "ô đã xong" của mảng sống: đậm hơn một chút ở chế độ tối */
+  --color-mint: var(--mint);
+  --color-sky: var(--sky);
+  --color-butter: var(--butter);
+  --color-lavender: var(--lavender);
+  --color-peach: var(--peach);
+  --color-track: var(--track);
+  --color-control: var(--control);
+  --shadow-soft: var(--soft-shadow);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Chế độ sáng: nền kem ấm, hồng đào là màu nhấn */
+:root {
+  --background: #fbf6ee;
+  --foreground: #2b2a33;
+  --card: #ffffff;
+  --card-foreground: #2b2a33;
+  --popover: #ffffff;
+  --popover-foreground: #2b2a33;
+  --primary: #f2836a;
+  --primary-foreground: #2b2a33;
+  --secondary: #f7f1e7;
+  --secondary-foreground: #2b2a33;
+  --muted: #f7f1e7;
+  --muted-foreground: #68646f;
+  --accent: #ffddd3;
+  --accent-foreground: #2b2a33;
+  --destructive: #c2410c;
+  --border: #e8ddcc;
+  --input: #d6c9b5;
+  --ring: #6a9df2;
+  --track: #efe6d8;
+  --control: #8f8697;
+  --mint: #4cbb86;
+  --sky: #6a9df2;
+  --butter: #e3a82a;
+  --lavender: #a47fe3;
+  --peach: #f2836a;
+  --chart-1: #4cbb86;
+  --chart-2: #6a9df2;
+  --chart-3: #e3a82a;
+  --chart-4: #a47fe3;
+  --chart-5: #f2836a;
+  --radius: 1rem;
+  --soft-shadow: 0 8px 24px rgb(122 92 60 / 0.08);
+  --sidebar: #f5ede0;
+  --sidebar-foreground: #2b2a33;
+  --sidebar-primary: #ffddd3;
+  --sidebar-primary-foreground: #2b2a33;
+  --sidebar-accent: #efe6d8;
+  --sidebar-accent-foreground: #2b2a33;
+  --sidebar-border: #e8ddcc;
+  --sidebar-ring: #6a9df2;
+}
+
+/* Chế độ tối: các màu pastel trên nền xanh than */
+.dark {
+  --background: #1c2230;
+  --foreground: #f3efe8;
+  --card: #262e3f;
+  --card-foreground: #f3efe8;
+  --popover: #262e3f;
+  --popover-foreground: #f3efe8;
+  --primary: #f2836a;
+  --primary-foreground: #2b2a33;
+  --secondary: #2d3648;
+  --secondary-foreground: #f3efe8;
+  --muted: #2d3648;
+  --muted-foreground: #b4afbf;
+  --accent: #353f53;
+  --accent-foreground: #f3efe8;
+  --destructive: #fb923c;
+  --border: #3a4458;
+  --input: #4a5569;
+  --ring: #6a9df2;
+  --track: #353f53;
+  --control: #8e97ab;
+  --mint: #3fa876;
+  --sky: #5a8fe6;
+  --butter: #c28b1e;
+  --lavender: #9672da;
+  --peach: #e6735a;
+  --chart-1: #3fa876;
+  --chart-2: #5a8fe6;
+  --chart-3: #c28b1e;
+  --chart-4: #9672da;
+  --chart-5: #e6735a;
+  --soft-shadow: 0 8px 24px rgb(0 0 0 / 0.28);
+  --sidebar: #171c28;
+  --sidebar-foreground: #f3efe8;
+  --sidebar-primary: #ffcfc2;
+  --sidebar-primary-foreground: #2b2a33;
+  --sidebar-accent: #2d3648;
+  --sidebar-accent-foreground: #f3efe8;
+  --sidebar-border: #3a4458;
+  --sidebar-ring: #6a9df2;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  html {
+    @apply font-sans;
+  }
+}

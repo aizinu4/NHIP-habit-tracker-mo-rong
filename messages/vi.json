@@ -1,0 +1,93 @@
+{
+  "app": {
+    "name": "Nhịp",
+    "tagline": "Sổ tay cuộc sống: giữ nhịp thói quen mỗi ngày"
+  },
+  "nav": {
+    "label": "Điều hướng chính",
+    "today": "Hôm nay",
+    "month": "Tháng",
+    "habits": "Thói quen",
+    "stats": "Thống kê",
+    "settings": "Cài đặt"
+  },
+  "mascot": {
+    "sleepy": "Bé Nhịp đang ngái ngủ",
+    "awake": "Bé Nhịp đã tỉnh, mỉm cười",
+    "happy": "Bé Nhịp đang cười tít mắt",
+    "party": "Bé Nhịp đang nhảy múa ăn mừng"
+  },
+  "setup": {
+    "title": "Chưa kết nối Supabase",
+    "body": "Ứng dụng đang chạy ở chế độ xem thử: chưa đăng nhập được và chưa lưu dữ liệu. Làm theo mục “Cấu hình Supabase” trong README để bật."
+  },
+  "user": {
+    "guest": "Bạn",
+    "preview": "Chế độ xem thử",
+    "settings": "Cài đặt tài khoản"
+  },
+  "comingSoon": {
+    "badge": "Đang xây dựng"
+  },
+  "today": {
+    "title": "Hôm nay",
+    "greeting": {
+      "morning": "Chào buổi sáng, {name}!",
+      "afternoon": "Chào buổi chiều, {name}!",
+      "evening": "Chào buổi tối, {name}!"
+    },
+    "createHabit": "Thói quen mới",
+    "emptyTitle": "Chưa có thói quen nào",
+    "emptyBody": "Tạo thói quen đầu tiên để đánh thức bé Nhịp nhé. Bắt đầu nhỏ thôi: một ly nước, năm phút đọc sách.",
+    "summary": "Đang theo dõi {count, plural, other {# thói quen}}. Danh sách check-in sẽ có ở bước tiếp theo.",
+    "dbError": "Chưa đọc được dữ liệu. Kiểm tra xem đã chạy file migration trong thư mục supabase/migrations chưa."
+  },
+  "month": {
+    "title": "Lưới tháng",
+    "description": "Bảng tháng kiểu bullet journal: mỗi hàng một thói quen, mỗi cột một ngày.",
+    "plan": "Theo kế hoạch, lưới tháng và chế độ xem tuần có ở tuần 2."
+  },
+  "habits": {
+    "title": "Thói quen",
+    "description": "Tạo, sửa và lưu trữ thói quen theo ngày, tuần hoặc tháng.",
+    "plan": "Theo kế hoạch, tạo và sửa thói quen với 3 chu kỳ và 4 kiểu đo có ở tuần 1."
+  },
+  "stats": {
+    "title": "Thống kê",
+    "description": "Chuỗi ngày, tỷ lệ hoàn thành và heatmap cả năm.",
+    "plan": "Theo kế hoạch, chuỗi ngày, tỷ lệ hoàn thành và heatmap có ở tuần 3."
+  },
+  "settings": {
+    "title": "Cài đặt",
+    "account": "Tài khoản",
+    "signedInAs": "Đang đăng nhập bằng {email}",
+    "previewAccount": "Chưa đăng nhập vì ứng dụng chưa kết nối Supabase.",
+    "signOut": "Đăng xuất",
+    "appearance": "Giao diện",
+    "theme": {
+      "label": "Chế độ màu",
+      "light": "Sáng",
+      "dark": "Tối",
+      "system": "Theo máy"
+    },
+    "language": "Ngôn ngữ",
+    "languageCurrent": "Tiếng Việt",
+    "languageNote": "Bản tiếng Anh sẽ thêm sau khi bản tiếng Việt ổn định."
+  },
+  "auth": {
+    "title": "Chào mừng đến với Nhịp",
+    "google": "Tiếp tục với Google",
+    "or": "hoặc",
+    "emailLabel": "Email",
+    "emailPlaceholder": "ban@example.com",
+    "sendLink": "Gửi link đăng nhập",
+    "sending": "Đang gửi…",
+    "redirecting": "Đang chuyển tới Google…",
+    "sentTitle": "Kiểm tra hộp thư nhé!",
+    "sentBody": "Mình đã gửi link đăng nhập tới {email}. Mở link trên trình duyệt này để vào Nhịp.",
+    "useAnotherEmail": "Dùng email khác",
+    "error": "Đăng nhập chưa được. Thử lại sau ít phút nhé.",
+    "callbackError": "Link đăng nhập không hợp lệ hoặc đã hết hạn. Gửi lại link mới nhé.",
+    "notConfigured": "Chưa kết nối Supabase nên chưa đăng nhập được. Làm theo README để cấu hình."
+  }
+}
